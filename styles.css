@@ -1,0 +1,114 @@
+/* --- Global Reset and Setup --- */
+:root {
+    /* Define Color Palette based on your image */
+    --primary-dark: #101F45; /* Deep Navy Background */
+    --secondary-dark: #1D3461; /* Slightly Lighter Card/Section Background */
+    --accent-blue: #3C7CFF; /* Bright Blue for Links/Highlights */
+    --text-light: #F0F0F0; /* Off-White Text */
+    --text-muted: #A0A0A0; /* Muted Text/Labels */
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Arial', sans-serif; /* Use a clean, modern font */
+}
+
+body {
+    background-color: var(--primary-dark);
+    color: var(--text-light);
+    line-height: 1.6;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh; /* Ensures full viewport height */
+}
+
+/* --- Layout Container --- */
+.container {
+    width: 90%;
+    max-width: 1000px; /* Limits max width for desktop view */
+    background-color: var(--secondary-dark);
+    padding: 40px;
+    border-radius: 12px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5); /* Subtle lift effect */
+}
+
+/* --- Header & Profile Styling --- */
+header {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+header h1 {
+    font-size: 2.5em;
+    color: var(--text-light);
+    margin-bottom: 5px;
+}
+
+header p {
+    color: var(--accent-blue);
+    font-size: 1.1em;
+}
+
+/* --- Section Styling --- */
+section {
+    padding: 20px 0;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+section h2 {
+    color: var(--accent-blue);
+    font-size: 1.5em;
+    margin-bottom: 15px;
+    border-left: 4px solid var(--accent-blue);
+    padding-left: 10px;
+}
+
+/* --- Contact List Styling (using <ul>) --- */
+#contact-info ul {
+    list-style: none;
+}
+
+#contact-info li {
+    padding: 8px 0;
+    font-size: 1em;
+}
+
+#contact-info a {
+    color: var(--text-light); /* Make the links stand out */
+    text-decoration: none;
+    transition: color 0.3s;
+}
+
+#contact-info a:hover {
+    color: var(--accent-blue); /* Hover effect */
+}
+
+/* --- Profile Summary Styling --- */
+.profile-summary p {
+    color: var(--text-light);
+    font-size: 1em;
+}
+
+/* --- Image Styling --- */
+.profile-pic {
+    border-radius: 50%; /* Makes the image circular like your example */
+    border: 3px solid var(--accent-blue);
+    display: block;
+    margin: 15px auto;
+}
+
+/* --- Footer Styling --- */
+footer {
+    text-align: center;
+    padding-top: 20px;
+    font-size: 0.8em;
+    color: var(--text-muted);
+}
+
+/* Remove border from the last section */
+#practical-showcase {
+    border-bottom: none;
+}
